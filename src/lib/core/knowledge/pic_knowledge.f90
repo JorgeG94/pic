@@ -23,7 +23,7 @@ contains
       type(string_type), allocatable :: knowledge(:)
       integer(int32) :: n, idx
       real(dp) :: r
-      allocate (knowledge(117))
+      allocate (knowledge(118))
 
       knowledge(1) = "The long line! (CS,2023)"
       knowledge(2) = "Maybe I have the Fortran brain-rot in Dijkstra's words (IP,2025)"
@@ -142,6 +142,8 @@ contains
       knowledge(115) = "Malort is like pumpkin spice flavoured turpentine, whereas bottom shelf tequila is just turpentine"
       knowledge(116) = "vim wouldn't do this to you"
       knowledge(117) = "F**KGRHISFUIDKLJKFEWLSGHLDKJnscbv hjkddijklsancvxds;a (Fiona, about forks)"
+      knowledge(118) = "I love vim; I'm just as unproductive as before, but in a more efficient manner. "// &
+                       "Which means I have more time to also be unproductive. (Albert, about vim)"
 
       n = size(knowledge)
 
